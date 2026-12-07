@@ -15,6 +15,8 @@ from sqlalchemy import Enum as SAEnum
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from user import User
 
+from app.models.metric import WorkoutMetric
+
 
 class SportType(Enum):
     swim = 1
@@ -26,7 +28,7 @@ class SportType(Enum):
 
 class Workout(Base):
     __tablename__ = "workout"
-    __mapper_args__ = (
+    __table_args__= (
         CheckConstraint("rpe >= 1 AND rpw <= 10", name="check_rpe_range")
     )
 
@@ -42,4 +44,5 @@ class Workout(Base):
     notes: Mapped[str | None] = mapped_column(Text, nullable=True)
 
     user: Mapped["User"] = relationship(back_populates="workouts")
+    metrics: Mapped["WorkoutMetric | None"] = relationship(back_populates="workout", cascade="all, delete-orphan")
 
