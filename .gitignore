@@ -12,3 +12,8 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
