@@ -17,3 +17,9 @@ Thumbs.db
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+
+.env
+.venv/
+__pycache__/
+*.docx
+data/
