@@ -1,10 +1,3 @@
-"""
-Función parse_weekly_plan(raw_text: str, week_start_date: date) -> list[dict] 
-    que llama al LLM con response_schema=WeeklyPlanParsed y un prompt estricto en español/catalán con reglas claras: 
-        separar sesiones múltiples del mismo día en objetos distintos (ej. Força + Run el viernes), 
-        ignorar días de Descans, y 
-        mapear week_start_date + day_offset a scheduled_datereal.
-"""
 from datetime import date, timedelta
 from io import BytesIO
 from pathlib import Path

@@ -8,7 +8,9 @@ class Settings(BaseSettings):
     password: str = Field(validation_alias="POSTGRES_PASSWORD")
     db: str = Field(validation_alias="POSTGRES_DB")
     db_url : str = Field(validation_alias="DATABASE_URL")
+    cors_origins: list[str] = ["http://localhost:3000","http://localhost:5173"]
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
 settings = Settings()
+
