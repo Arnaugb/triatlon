@@ -2,6 +2,9 @@ alembic==1.20.1
 annotated-doc==0.0.7
 annotated-types==0.8.0
 anyio==4.16.0
+argon2-cffi==25.1.0
+argon2-cffi-bindings==26.2.0
+cffi==2.1.1
 click==8.5.1
 fastapi==0.168.0
 garmin-fit-sdk==21.223.0
@@ -23,10 +26,13 @@ pandas==3.1.2
 pluggy==1.7.0
 psycopg==3.3.10
 psycopg-binary==3.3.10
+pwdlib==0.4.2
+pycparser==3.12
 pydantic==2.14.4
 pydantic-settings==2.16.4
 pydantic_core==2.50.5
 Pygments==2.21.0
+PyJWT==2.15.1
 pytest==9.2.0
 python-dateutil==4.0.0
 python-docx==1.2.0
